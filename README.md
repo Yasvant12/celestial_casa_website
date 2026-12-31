@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hotel Celestial Casa
 
-## Getting Started
+The current milestone is the responsive homepage for Hotel Celestial Casa in
+Ashiyana, Lucknow. It uses the supplied Stitch export as a visual reference and
+locally optimized photographs from the hotel’s official website.
 
-First, run the development server:
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). Run `npm run lint` and
+`npm run build` before publishing.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Set `NEXT_PUBLIC_SITE_URL` when deploying to a different canonical domain; the
+default is `https://celestialcasa.in`. Copy `.env.example` to `.env.local` to
+override it locally.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project structure
 
-## Learn More
+```text
+app/
+  layout.tsx                 Root fonts and metadata
+  page.tsx                   Homepage composition and Hotel JSON-LD
+  globals.css                Tailwind theme and responsive design system
+  loading.tsx
+  not-found.tsx
+  robots.ts
+  sitemap.ts
+components/
+  common/
+    reveal.tsx               Reusable reduced-motion-aware section entrance
+  home/
+    enquiry-form.tsx         Validated frontend-only enquiry preview
+    gallery-carousel.tsx     Responsive Swiper gallery
+  layout/
+    site-header.tsx          Sticky header and mobile navigation
+    site-footer.tsx
+config/
+  site.ts                    Canonical URL and hotel contact-page settings
+data/
+  home.ts                    Homepage copy, image references, and facilities
+public/
+  images/hotel/              Optimized official hotel photographs
+```
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The enquiry form validates details in the browser only; it does not transmit
+requests, check availability, or confirm a booking. Connect a reservation
+service before accepting enquiries through this form.

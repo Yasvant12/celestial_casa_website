@@ -1,0 +1,484 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Method Selection — Hotel Celestial Casa, Lucknow</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F8F6F0',
+        'pure-white': '#FFFFFF',
+        'champagne-gold': '#C7A56D',
+        'forest-green': '#294A3B',
+        'muted-sage': '#A8B5A0',
+        'soft-sand': '#E9E1D5',
+        'warm-grey': '#77736C',
+        'primary': '#294A3B',
+        'on-primary': '#FFFFFF',
+        'primary-deep': '#153628',
+        'primary-tint': '#D4F9E4',
+        'secondary': '#C7A56D',
+        'on-secondary': '#271900',
+        'secondary-tint': '#FFEED9',
+        'tertiary': '#A8B5A0',
+        'on-tertiary': '#141E10',
+        'tertiary-tint': '#E8F5DE',
+        'surface': '#F8F6F0',
+        'surface-card': '#FFFFFF',
+        'surface-sand': '#E9E1D5',
+        'on-surface': '#1D1B16',
+        'on-surface-muted': '#615E57',
+        'outline': '#CBC6BD',
+        'outline-subtle': '#E8E2D9',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '20px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section-sm': '64px',
+        'section': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '72px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-xl-mobile': ['34px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '450ms',
+        'image-reveal': '700ms',
+        'nav-underline': '260ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-reveal': '0ms',
+        'nav-underline': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'nav-underline': 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Roboto:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- SHARED HEADER -->
+    <header id="site-header" class="sticky top-0 z-50 bg-surface-card/95 border-b border-outline-subtle">
+      <div class="max-w-[1360px] mx-auto px-gutter-md md:px-gutter-xl py-gutter-sm flex items-center justify-between gap-gutter-lg">
+        <a href="../homepage/HotelCelestialCasaHomepage.html" aria-label="Hotel Celestial Casa Home" class="flex items-center shrink-0">
+          <img src="data:image/png;base64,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" alt="Hotel Celestial Casa" class="h-11 sm:h-12 w-auto object-contain">
+        </a>
+        <div class="flex items-center gap-gutter-md">
+          <span class="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-tertiary-tint text-on-tertiary px-3 py-1 font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">lock</span>
+            <span>256-Bit Encrypted Checkout</span>
+          </span>
+          <a href="tel:+917054250911" class="inline-flex items-center gap-1.5 font-body font-semibold text-body-sm text-on-surface-muted hover:text-primary tabular-nums">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">call</span>
+            <span>+91 7054250911</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- UNIFIED CHECKOUT PROGRESS INDICATOR -->
+    <div class="bg-surface-sand/50 border-b border-outline-subtle">
+      <div class="max-w-[1360px] mx-auto px-gutter-md md:px-gutter-xl py-3">
+        <ol aria-label="Booking Progress" class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <li class="flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-tertiary-tint text-primary font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>
+            </span>
+            <a href="../booking-rate-selection/HotelCelestialCasaRateSelection.html" class="font-label text-label-sm uppercase tracking-wider text-primary hover:underline">Select Room</a>
+          </li>
+          <li class="hidden sm:block h-px flex-1 bg-primary/40 mx-2" aria-hidden="true"></li>
+          <li class="flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-tertiary-tint text-primary font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>
+            </span>
+            <a href="../booking-guest-details/HotelCelestialCasaGuestDetails.html" class="font-label text-label-sm uppercase tracking-wider text-primary hover:underline">Guest Details</a>
+          </li>
+          <li class="hidden sm:block h-px flex-1 bg-primary/40 mx-2" aria-hidden="true"></li>
+          <li class="flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary text-on-primary font-label text-label-sm">3</span>
+            <span class="font-label text-label-sm uppercase tracking-wider text-primary font-bold">Payment</span>
+          </li>
+          <li class="hidden sm:block h-px flex-1 bg-outline mx-2" aria-hidden="true"></li>
+          <li class="flex items-center gap-2">
+            <span class="inline-flex items-center justify-center w-6 h-6 rounded-full border border-outline bg-surface-card text-on-surface-muted font-label text-label-sm">4</span>
+            <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-muted">Confirmation</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <main class="flex-1 py-gutter-xl">
+      <div class="max-w-[1360px] mx-auto px-gutter-md md:px-gutter-xl">
+
+        <div class="mb-gutter-xl">
+          <a href="../booking-guest-details/HotelCelestialCasaGuestDetails.html" class="inline-flex items-center gap-1.5 font-label text-label-sm uppercase tracking-wider text-primary hover:underline mb-2">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span>
+            <span>Back to Guest Details</span>
+          </a>
+          <h1 class="font-display font-bold text-headline-lg-mobile sm:text-headline-lg text-on-surface">
+            Choose Payment Method
+          </h1>
+          <p class="font-body text-body-sm text-on-surface-muted mt-1">
+            UI Prototype Only · Select Card, UPI, or Scan QR to preview the payment experience for Booking Reference <strong class="text-on-surface">CC-2026-8492</strong>.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-2xl items-start">
+
+          <!-- Left Column: Payment Options (8 cols) -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+            <!-- Payment Method Selector Tabs -->
+            <div role="tablist" aria-label="Payment Methods" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <button type="button" role="tab" aria-selected="true" data-pay-tab="card" class="pay-tab-btn rounded-lg border-2 border-primary bg-surface-card p-gutter-md text-left flex items-center gap-3 transition-colors">
+                <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">credit_card</span>
+                </span>
+                <div>
+                  <span class="font-label text-label-sm uppercase tracking-wider text-primary block">Option A</span>
+                  <span class="font-title font-bold text-title-md text-on-surface">Credit / Debit Card</span>
+                </div>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-pay-tab="upi" class="pay-tab-btn rounded-lg border border-outline-subtle bg-surface-card p-gutter-md text-left flex items-center gap-3 hover:border-primary transition-colors">
+                <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface text-primary shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+                </span>
+                <div>
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-muted block">Option B</span>
+                  <span class="font-title font-bold text-title-md text-on-surface">UPI Payment</span>
+                </div>
+              </button>
+
+              <button type="button" role="tab" aria-selected="false" data-pay-tab="qr" class="pay-tab-btn rounded-lg border border-outline-subtle bg-surface-card p-gutter-md text-left flex items-center gap-3 hover:border-primary transition-colors">
+                <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface text-primary shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+                </span>
+                <div>
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-surface-muted block">Option C</span>
+                  <span class="font-title font-bold text-title-md text-on-surface">Scan QR &amp; Pay</span>
+                </div>
+              </button>
+            </div>
+
+            <!-- OPTION A: CREDIT / DEBIT CARD PANEL -->
+            <section id="pay-panel-card" class="pay-panel bg-surface-card rounded-lg border border-outline-subtle p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-outline-subtle pb-gutter-md">
+                <div>
+                  <h2 class="font-headline font-bold text-headline-md text-on-surface">Credit or Debit Card</h2>
+                  <p class="font-body text-body-sm text-on-surface-muted">Visa, Mastercard, RuPay, and American Express accepted.</p>
+                </div>
+                <div class="flex items-center gap-2 font-label text-label-sm uppercase tracking-wider">
+                  <span class="rounded-sm border border-outline bg-surface px-2.5 py-1 text-on-surface">VISA</span>
+                  <span class="rounded-sm border border-outline bg-surface px-2.5 py-1 text-on-surface">Mastercard</span>
+                  <span class="rounded-sm border border-outline bg-surface px-2.5 py-1 text-on-surface">RuPay</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 gap-gutter-md">
+                <div class="flex flex-col gap-1.5">
+                  <label for="card-num" class="font-label text-label-sm uppercase tracking-wider text-on-surface">Card Number</label>
+                  <input id="card-num" type="text" value="4532 •••• •••• 8841" class="rounded-md border border-outline bg-surface px-4 py-3 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-primary">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-1.5">
+                    <label for="card-exp" class="font-label text-label-sm uppercase tracking-wider text-on-surface">Expiry Date (MM/YY)</label>
+                    <input id="card-exp" type="text" value="08/29" class="rounded-md border border-outline bg-surface px-4 py-3 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-primary">
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <label for="card-cvv" class="font-label text-label-sm uppercase tracking-wider text-on-surface">Security Code (CVV)</label>
+                    <input id="card-cvv" type="password" value="842" class="rounded-md border border-outline bg-surface px-4 py-3 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-primary">
+                  </div>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label for="card-holder" class="font-label text-label-sm uppercase tracking-wider text-on-surface">Name on Card</label>
+                  <input id="card-holder" type="text" value="AARAV MALHOTRA" class="rounded-md border border-outline bg-surface px-4 py-3 font-body text-body-md text-on-surface uppercase focus:border-primary focus:ring-primary">
+                </div>
+              </div>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-sm border-t border-outline-subtle">
+                <span class="font-body text-body-sm text-on-surface-muted flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-primary text-body-md" aria-hidden="true">verified_user</span>
+                  <span>PCI-DSS Compliant · Sample UI Only</span>
+                </span>
+                <a href="../booking-success/HotelCelestialCasaBookingSuccess.html" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-8 py-3.5 font-label text-label-sm uppercase tracking-wider hover:bg-primary-deep transition-colors">
+                  <span>Pay ₹20,563 Securely</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </section>
+
+            <!-- OPTION B: UPI PAYMENT PANEL -->
+            <section id="pay-panel-upi" hidden class="pay-panel bg-surface-card rounded-lg border border-outline-subtle p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="border-b border-outline-subtle pb-gutter-md">
+                <h2 class="font-headline font-bold text-headline-md text-on-surface">Instant UPI Payment</h2>
+                <p class="font-body text-body-sm text-on-surface-muted">Pay directly from your preferred UPI app with zero convenience fee.</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+                <label class="cursor-pointer rounded-md border-2 border-primary bg-surface p-gutter-md flex items-center gap-3">
+                  <input type="radio" name="upiApp" value="gpay" checked class="text-primary focus:ring-primary">
+                  <div>
+                    <span class="font-title font-bold text-title-md text-on-surface block">Google Pay</span>
+                    <span class="font-body text-body-sm text-on-surface-muted">Instant UPI</span>
+                  </div>
+                </label>
+                <label class="cursor-pointer rounded-md border border-outline-subtle bg-surface p-gutter-md flex items-center gap-3 hover:border-primary">
+                  <input type="radio" name="upiApp" value="phonepe" class="text-primary focus:ring-primary">
+                  <div>
+                    <span class="font-title font-bold text-title-md text-on-surface block">PhonePe</span>
+                    <span class="font-body text-body-sm text-on-surface-muted">Instant UPI</span>
+                  </div>
+                </label>
+                <label class="cursor-pointer rounded-md border border-outline-subtle bg-surface p-gutter-md flex items-center gap-3 hover:border-primary">
+                  <input type="radio" name="upiApp" value="paytm" class="text-primary focus:ring-primary">
+                  <div>
+                    <span class="font-title font-bold text-title-md text-on-surface block">Paytm UPI</span>
+                    <span class="font-body text-body-sm text-on-surface-muted">Instant UPI</span>
+                  </div>
+                </label>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="upi-id" class="font-label text-label-sm uppercase tracking-wider text-on-surface">Enter UPI ID / VPA</label>
+                <input id="upi-id" type="text" value="aarav.malhotra@okicici" class="rounded-md border border-outline bg-surface px-4 py-3 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+              </div>
+
+              <div class="flex justify-end pt-gutter-sm border-t border-outline-subtle">
+                <a href="../booking-success/HotelCelestialCasaBookingSuccess.html" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-8 py-3.5 font-label text-label-sm uppercase tracking-wider hover:bg-primary-deep transition-colors">
+                  <span>Verify &amp; Pay ₹20,563</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </section>
+
+            <!-- OPTION C: SCAN QR AND PAY PANEL -->
+            <section id="pay-panel-qr" hidden class="pay-panel bg-surface-card rounded-lg border border-outline-subtle p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-outline-subtle pb-gutter-md">
+                <div>
+                  <h2 class="font-headline font-bold text-headline-md text-on-surface">Scan QR &amp; Pay</h2>
+                  <p class="font-body text-body-sm text-on-surface-muted">Sample QR payment prototype · Scan with Google Pay, PhonePe, or Paytm.</p>
+                </div>
+                <span class="rounded-full bg-surface-sand px-3 py-1 font-label text-label-sm uppercase tracking-wider text-on-surface tabular-nums">
+                  Expires in <span id="qr-timer" class="text-primary font-bold">09:45</span>
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+                <!-- Sample QR Placeholder Box -->
+                <div class="md:col-span-5 flex flex-col items-center justify-center rounded-lg border border-outline bg-surface p-gutter-lg gap-gutter-sm">
+                  <span class="rounded-full bg-primary-deep text-on-primary px-3 py-0.5 font-label text-label-sm uppercase tracking-wider">Sample QR Placeholder</span>
+                  <svg class="w-44 h-44 text-on-surface" viewBox="0 0 120 120" fill="none" aria-label="Sample Payment QR Code Placeholder">
+                    <rect x="4" y="4" width="112" height="112" rx="8" fill="#FFFFFF" stroke="#CBC6BD" stroke-width="2"></rect>
+                    <rect x="14" y="14" width="28" height="28" rx="3" stroke="#294A3B" stroke-width="4"></rect>
+                    <rect x="22" y="22" width="12" height="12" fill="#294A3B"></rect>
+                    <rect x="78" y="14" width="28" height="28" rx="3" stroke="#294A3B" stroke-width="4"></rect>
+                    <rect x="86" y="22" width="12" height="12" fill="#294A3B"></rect>
+                    <rect x="14" y="78" width="28" height="28" rx="3" stroke="#294A3B" stroke-width="4"></rect>
+                    <rect x="22" y="86" width="12" height="12" fill="#294A3B"></rect>
+                    <path d="M52 18H68M52 28H60M52 38H68M18 54H34M46 54H74M84 54H102M22 66H42M54 66H70M82 66H98M52 80H66M78 80H102M52 94H72M84 94H100" stroke="#1D1B16" stroke-width="4" stroke-linecap="square"></path>
+                  </svg>
+                  <span class="font-body text-body-sm text-on-surface-muted text-center">UI Prototype Only · Not a live payment QR</span>
+                </div>
+
+                <!-- QR Details & State Switcher -->
+                <div class="md:col-span-7 flex flex-col gap-gutter-md">
+                  <div class="rounded-md bg-surface border border-outline-subtle p-gutter-md flex flex-col gap-2 font-body text-body-sm">
+                    <div class="flex justify-between">
+                      <span class="text-on-surface-muted">Booking Reference</span>
+                      <span class="font-bold text-on-surface tabular-nums">CC-2026-8492</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-on-surface-muted">Exact Payable Amount</span>
+                      <span class="font-headline font-bold text-title-lg text-primary tabular-nums">₹20,563</span>
+                    </div>
+                  </div>
+
+                  <!-- Interactive Pending vs Successful State Preview -->
+                  <div id="qr-state-pending" class="rounded-md bg-surface-sand/60 border border-outline p-gutter-md flex items-center gap-3">
+                    <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">hourglass_top</span>
+                    <div>
+                      <span class="font-title font-bold text-title-md text-on-surface block">Payment Pending</span>
+                      <span class="font-body text-body-sm text-on-surface-muted">Awaiting confirmation from your UPI application...</span>
+                    </div>
+                  </div>
+
+                  <div id="qr-state-success" hidden class="rounded-md bg-tertiary-tint border border-primary/30 p-gutter-md flex items-center gap-3">
+                    <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">check_circle</span>
+                    <div>
+                      <span class="font-title font-bold text-title-md text-on-surface block">Payment Successful (₹20,563)</span>
+                      <span class="font-body text-body-sm text-on-surface-muted">Reference: PAY-UPI-9948210 · Ready to view your voucher.</span>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-wrap items-center gap-gutter-sm pt-1">
+                    <button id="simulate-qr-success" type="button" class="rounded-full border border-primary text-primary px-5 py-2.5 font-label text-label-sm uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-colors">
+                      Simulate Payment Success
+                    </button>
+                    <a href="../booking-success/HotelCelestialCasaBookingSuccess.html" class="rounded-full bg-primary text-on-primary px-6 py-2.5 font-label text-label-sm uppercase tracking-wider hover:bg-primary-deep transition-colors">
+                      View Confirmation
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+          </div>
+
+          <!-- Right Column: Sticky Price & Trust Summary (4 cols) -->
+          <aside class="lg:col-span-4 lg:sticky lg:top-24 bg-surface-card rounded-lg border border-outline-subtle p-gutter-xl flex flex-col gap-gutter-lg shadow-[0_20px_50px_-22px_rgba(29,27,22,0.16)]">
+            <div class="border-b border-outline-subtle pb-gutter-md">
+              <span class="font-label text-label-sm uppercase tracking-wider text-primary block">Booking Reference: CC-2026-8492</span>
+              <h3 class="font-headline font-bold text-title-lg text-on-surface mt-1">Celestial Heritage Suite</h3>
+              <span class="font-body text-body-sm text-on-surface-muted">30 Dec 2026 – 01 Jan 2027 · 2 Nights · 1 Room</span>
+            </div>
+
+            <div class="flex flex-col gap-2 font-body text-body-sm">
+              <div class="flex justify-between text-on-surface-muted">
+                <span>Room &amp; Breakfast (2 Nights)</span>
+                <span class="tabular-nums">₹20,200</span>
+              </div>
+              <div class="flex justify-between text-primary">
+                <span>Direct Privilege (10% Off)</span>
+                <span class="tabular-nums">− ₹1,840</span>
+              </div>
+              <div class="flex justify-between text-on-surface-muted">
+                <span>GST &amp; Taxes (12%)</span>
+                <span class="tabular-nums">₹2,203</span>
+              </div>
+              <div class="flex justify-between pt-gutter-md mt-1 border-t border-outline-subtle font-title font-bold text-title-lg text-on-surface">
+                <span>Payable Now</span>
+                <span class="text-primary tabular-nums">₹20,563</span>
+              </div>
+            </div>
+
+            <div class="rounded-md bg-surface border border-outline-subtle p-gutter-md flex items-start gap-2.5 font-body text-body-sm text-on-surface-muted">
+              <span class="material-symbols-outlined text-primary text-title-md shrink-0" aria-hidden="true">shield</span>
+              <span>Free cancellation up to 48 hours prior to check-in. Instant confirmation voucher issued upon payment.</span>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer class="bg-surface-card border-t border-outline-subtle py-gutter-xl">
+      <div class="max-w-[1360px] mx-auto px-gutter-md md:px-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-on-surface-muted">
+        <span>© 2026 Hotel Celestial Casa, Ashiyana, Lucknow.</span>
+        <span>Concierge Desk: +91 7054250911 · info@celestialcasa.in</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.pay-tab-btn');
+      const panels = {
+        card: document.getElementById('pay-panel-card'),
+        upi: document.getElementById('pay-panel-upi'),
+        qr: document.getElementById('pay-panel-qr'),
+      };
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.getAttribute('data-pay-tab');
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.classList.toggle('border-2', active);
+            t.classList.toggle('border-primary', active);
+            t.classList.toggle('border-outline-subtle', !active);
+          });
+          Object.keys(panels).forEach((k) => {
+            if (k === target) {
+              panels[k].removeAttribute('hidden');
+            } else {
+              panels[k].setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      const simBtn = document.getElementById('simulate-qr-success');
+      const pendingBox = document.getElementById('qr-state-pending');
+      const successBox = document.getElementById('qr-state-success');
+      if (simBtn && pendingBox && successBox) {
+        simBtn.addEventListener('click', () => {
+          pendingBox.setAttribute('hidden', '');
+          successBox.removeAttribute('hidden');
+          simBtn.textContent = 'Payment Confirmed';
+        });
+      }
+    })();
+  </script>
+
+</body></html>
